@@ -10,7 +10,7 @@ My research interest:
 
 - **generative AI**, **diffusion models**, **computer vision**
 - **AI4S**
-- **RSI model**
+- **Agent RSI**
 
 
 <p align="center">Let's see my github visitors number!</p>
