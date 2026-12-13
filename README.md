@@ -6,6 +6,12 @@ Hello,I'm an undergraduate student majoring in software engineering in Guohao co
 - 💬 Ask me about anything , HAPPY to meet friends!
 - 📫 How to reach me: ziyiizhuang@163.com
 
+My research interest:
+
+- **generative AI**, **diffusion models**, **computer vision**
+- **AI4S**
+- **RSI model**
+
 
 <p align="center">Let's see my github visitors number!</p>
 
